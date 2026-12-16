@@ -1,6 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// Brute Force Approach:
 void merge1(vector<int> &nums1, vector<int> &nums2) {
     vector<int> res;
     int i = 0, j = 0, n = nums1.size(), m = nums2.size();
@@ -14,6 +15,7 @@ void merge1(vector<int> &nums1, vector<int> &nums2) {
 }
 // TC: O(n + m), SC: O(n + m)
 
+// Better Solution:
 void merge2(vector<int> &nums1, vector<int> &nums2) {
     vector<int> res;
     int n = nums1.size(), m = nums2.size(), i = n - 1, j = 0;
@@ -26,6 +28,7 @@ void merge2(vector<int> &nums1, vector<int> &nums2) {
 }
 // TC: O(nlogn + mlogm), SC: O(logn + logm)
 
+// Optimal Solution:
 void merge3(vector<int> &nums1, vector<int> &nums2) {
     vector<int> res;
     int n = nums1.size(), m = nums2.size(), len = n + m, gap = (len / 2) + (len % 2);
